@@ -1,0 +1,9 @@
+spring.application.name: exchagerate
+
+# Telegram Configs
+telegram-bots:
+  bot-token: 8307944340:AAEM2gGxCWrix6J4h_WVc3l4X32SG6BAmsQ
+  username: caito25_bot
+
+cbr:
+  currency-rates-xml-url: http://www.cbr.ru/scripts/XML_daily.asp
